@@ -1,0 +1,11 @@
+{
+  "name": "free-privacy-resources-directory",
+  "version": "1.0.0",
+  "description": "A category-organized directory of privacy and security tools that are actually free forever — no affiliate links, open licenses only.",
+  "license": "MIT",
+  "type": "module",
+  "scripts": {
+    "build": "node build.js",
+    "test": "node --test"
+  }
+}

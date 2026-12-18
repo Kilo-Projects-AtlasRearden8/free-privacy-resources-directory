@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Free Privacy &amp; Security Resources Directory</title>
+<style>
+  :root { --ink: #1f2937; --muted: #4b5563; --line: #e5e7eb; --bg: #ffffff; --accent: #0d6efd; }
+  * { box-sizing: border-box; }
+  body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; line-height: 1.6; color: var(--ink); background: var(--bg); margin: 0; padding: 0; }
+  header { background: #f3f4f6; border-bottom: 1px solid var(--line); padding: 24px; }
+  header h1 { margin: 0; font-size: 1.5rem; }
+  header p { margin: 6px 0 0; color: var(--muted); font-size: 0.95rem; }
+  main { max-width: 860px; margin: 0 auto; padding: 32px 24px; }
+  h2 { font-size: 1.25rem; border-bottom: 2px solid var(--line); padding-bottom: 6px; margin-top: 32px; }
+  h3 { font-size: 1.1rem; margin: 16px 0 4px; }
+  h3 .cost { font-weight: normal; font-size: 0.85rem; color: var(--muted); }
+  p { margin: 8px 0; }
+  .resource { border: 1px solid var(--line); border-radius: 8px; padding: 16px; margin: 16px 0; background: #fafafa; }
+  .category { font-weight: bold; color: var(--accent); font-size: 0.9rem; }
+  .license, .platforms { font-size: 0.85rem; color: var(--muted); margin: 4px 0; }
+  .link a { color: var(--accent); text-decoration: none; }
+  .link a:hover { text-decoration: underline; }
+  .source a { color: var(--muted); text-decoration: underline; font-size: 0.85rem; }
+  ol.steps { padding-left: 20px; margin: 8px 0; }
+  ol.steps li { margin: 4px 0; }
+  footer { margin-top: 48px; padding: 24px; border-top: 1px solid var(--line); color: var(--muted); font-size: 0.9rem; }
+  a { color: var(--accent); }
+</style>
+</head>
+<body>
+<header>
+  <h1>Free Privacy &amp; Security Resources Directory</h1>
+  <p>A category-organized directory of privacy and security tools that are actually free forever — no affiliate links, open licenses only, beginner-friendly usage steps included.</p>
+</header>
+<main>
+  
+<section>
+  <h2>Passwords (2)</h2>
+  
+<article class="resource">
+  <h3>Bitwarden <span class="cost">(Free tier (no credit card required))</span></h3>
+  <p class="category">Passwords</p>
+  <p>Open-source password manager. The free tier includes unlimited passwords on unlimited devices, plus basic two-factor authentication, with no credit card required to sign up.</p>
+  <ol class="steps"><li>Create a free account at bitwarden.com (no credit card needed).</li><li>Install the Bitwarden app or browser extension on your devices.</li><li>Log in and save your passwords as you use websites; Bitwarden can fill them in for you.</li></ol>
+  <p class="license">License: GPL-3.0</p>
+  <p class="platforms">Platforms: Windows, macOS, Linux, iOS, Android, Web</p>
+  <p class="link"><a href="https://bitwarden.com">Bitwarden website</a></p>
+  <p class="source"><a href="https://github.com/bitwarden/clients">View source</a></p>
+</article>
+
+<article class="resource">
+  <h3>KeePassXC <span class="cost">(Free forever)</span></h3>
+  <p class="category">Passwords</p>
+  <p>Offline, open-source password manager. Your passwords live in an encrypted file stored only on your own computer — nothing syncs to the cloud unless you choose to move that file yourself.</p>
+  <ol class="steps"><li>Download KeePassXC from keepassxc.org and install it.</li><li>Create a new database file and set a strong master password.</li><li>Add your logins manually or import them from another manager; back up the database file regularly.</li></ol>
+  <p class="license">License: GPL-3.0</p>
+  <p class="platforms">Platforms: Windows, macOS, Linux</p>
+  <p class="link"><a href="https://keepassxc.org">KeePassXC website</a></p>
+  <p class="source"><a href="https://github.com/keepassxreboot/keepassxc">View source</a></p>
+</article>
+
+</section>
+
+<section>
+  <h2>Encryption (2)</h2>
+  
+<article class="resource">
+  <h3>VeraCrypt <span class="cost">(Free forever)</span></h3>
+  <p class="category">Encryption</p>
+  <p>Open-source disk encryption. Create an encrypted container file or encrypt an entire drive so that nobody can read the contents without the password.</p>
+  <ol class="steps"><li>Install VeraCrypt from veracrypt.fr.</li><li>Use the Volume Creation Wizard to make an encrypted container file.</li><li>Mount the container with your password whenever you need to access the files inside.</li></ol>
+  <p class="license">License: Apache-2.0 (VeraCrypt license)</p>
+  <p class="platforms">Platforms: Windows, macOS, Linux</p>
+  <p class="link"><a href="https://veracrypt.fr">VeraCrypt website</a></p>
+  <p class="source"><a href="https://github.com/veracrypt/VeraCrypt">View source</a></p>
+</article>
+
+<article class="resource">
+  <h3>GnuPG (GPG) <span class="cost">(Free forever)</span></h3>
+  <p class="category">Encryption</p>
+  <p>Open-source encryption tool for files and email. GPG lets you encrypt files so only a chosen recipient can read them, and sign files to prove they really came from you.</p>
+  <ol class="steps"><li>Install GnuPG (gpg4win on Windows, gnupg via package manager on Linux/macOS).</li><li>Generate your own key pair with `gpg --full-generate-key`.</li><li>Encrypt a file for someone with `gpg --encrypt --recipient &lt;their-email&gt; &lt;file&gt;`.</li></ol>
+  <p class="license">License: GPL-3.0</p>
+  <p class="platforms">Platforms: Windows, macOS, Linux</p>
+  <p class="link"><a href="https://gnupg.org">GnuPG (GPG) website</a></p>
+  <p class="source"><a href="https://gnupg.org/source">View source</a></p>
+</article>
+
+</section>
+
+<section>
+  <h2>Browsing (3)</h2>
+  
+<article class="resource">
+  <h3>Tor Browser <span class="cost">(Free forever)</span></h3>
+  <p class="category">Browsing</p>
+  <p>Free, open-source browser that routes your traffic through three volunteer relays so websites cannot easily see your IP address or location, and trackers are blocked by default.</p>
+  <ol class="steps"><li>Download Tor Browser only from torproject.org.</li><li>Install and open it — it connects to the Tor network automatically.</li><li>Use it like a normal browser; avoid installing extra add-ons, which can reduce your privacy.</li></ol>
+  <p class="license">License: BSD-3-Clause (Tor), various for components</p>
+  <p class="platforms">Platforms: Windows, macOS, Linux, Android</p>
+  <p class="link"><a href="https://torproject.org">Tor Browser website</a></p>
+  <p class="source"><a href="https://github.com/TheTorProject/tor-browser">View source</a></p>
+</article>
+
+<article class="resource">
+  <h3>Firefox <span class="cost">(Free forever)</span></h3>
+  <p class="category">Browsing</p>
+  <p>Open-source browser from the non-profit Mozilla. Includes Enhanced Tracking Protection by default and supports privacy extensions such as uBlock Origin.</p>
+  <ol class="steps"><li>Install Firefox from mozilla.org/firefox.</li><li>Open Settings &gt; Privacy &amp; Security and set Enhanced Tracking Protection to Strict.</li><li>Install uBlock Origin from the Firefox Add-ons site for ad and tracker blocking.</li></ol>
+  <p class="license">License: MPL-2.0</p>
+  <p class="platforms">Platforms: Windows, macOS, Linux, iOS, Android</p>
+  <p class="link"><a href="https://mozilla.org/firefox">Firefox website</a></p>
+  <p class="source"><a href="https://github.com/mozilla/gecko-dev">View source</a></p>
+</article>
+
+<article class="resource">
+  <h3>DuckDuckGo <span class="cost">(Free forever)</span></h3>
+  <p class="category">Browsing</p>
+  <p>Free search engine that does not track your searches or build a profile on you. Available as a website, browser extension, and mobile browser.</p>
+  <ol class="steps"><li>Set duckduckgo.com as your browser&#39;s default search engine.</li><li>Or install the DuckDuckGo browser/app for tracker blocking on top of private search.</li><li>Search as usual — your searches are not tied to a personal profile.</li></ol>
+  <p class="license">License: Proprietary (free service, not open source)</p>
+  <p class="platforms">Platforms: Web, iOS, Android, Browser extension</p>
+  <p class="link"><a href="https://duckduckgo.com">DuckDuckGo website</a></p>
+  
+</article>
+
+</section>
+
+<section>
+  <h2>Messaging (1)</h2>
+  
+<article class="resource">
+  <h3>Signal <span class="cost">(Free forever)</span></h3>
+  <p class="category">Messaging</p>
+  <p>Free, open-source messenger with end-to-end encryption by default. No ads, no tracking, and the Signal Protocol is used by other major messengers too.</p>
+  <ol class="steps"><li>Install Signal from signal.org or your phone&#39;s app store.</li><li>Register with your phone number and set up a registration lock PIN.</li><li>Start a chat — a lock icon means the conversation is end-to-end encrypted.</li></ol>
+  <p class="license">License: AGPL-3.0 (clients), GPL-3.0 (server)</p>
+  <p class="platforms">Platforms: iOS, Android, Windows, macOS, Linux</p>
+  <p class="link"><a href="https://signal.org">Signal website</a></p>
+  <p class="source"><a href="https://github.com/signalapp/Signal-Android">View source</a></p>
+</article>
+
+</section>
+
+<section>
+  <h2>Email &amp; Identity (0)</h2>
+  
+</section>
+
+<section>
+  <h2>File Sync &amp; Backup (2)</h2>
+  
+<article class="resource">
+  <h3>OnionShare <span class="cost">(Free forever)</span></h3>
+  <p class="category">File Sync &amp; Backup</p>
+  <p>Open-source tool for sharing files and hosting websites over the Tor network. Files go directly from your computer to the recipient — no third-party file-hosting service in between.</p>
+  <ol class="steps"><li>Install OnionShare from onionshare.org.</li><li>Drag a file into OnionShare and click Start sharing.</li><li>Send the generated .onion link to the recipient; they open it in Tor Browser to download.</li></ol>
+  <p class="license">License: GPL-3.0</p>
+  <p class="platforms">Platforms: Windows, macOS, Linux</p>
+  <p class="link"><a href="https://onionshare.org">OnionShare website</a></p>
+  <p class="source"><a href="https://github.com/onionshare/onionshare">View source</a></p>
+</article>
+
+<article class="resource">
+  <h3>Syncthing <span class="cost">(Free forever)</span></h3>
+  <p class="category">File Sync &amp; Backup</p>
+  <p>Open-source, peer-to-peer file synchronization. Your files sync directly between your own devices — there is no central company holding a copy.</p>
+  <ol class="steps"><li>Install Syncthing on each device you want to sync.</li><li>Add a folder on one device and share it with the other device&#39;s ID.</li><li>Accept the sharing request on the second device; files sync automatically.</li></ol>
+  <p class="license">License: MPL-2.0</p>
+  <p class="platforms">Platforms: Windows, macOS, Linux, Android</p>
+  <p class="link"><a href="https://syncthing.net">Syncthing website</a></p>
+  <p class="source"><a href="https://github.com/syncthing/syncthing">View source</a></p>
+</article>
+
+</section>
+
+<section>
+  <h2>Browser Extensions (1)</h2>
+  
+<article class="resource">
+  <h3>uBlock Origin <span class="cost">(Free forever)</span></h3>
+  <p class="category">Browser Extensions</p>
+  <p>Free, open-source ad and tracker blocker. Lightweight and effective, with no acceptable-ads program or whitelisted advertisers.</p>
+  <ol class="steps"><li>Install uBlock Origin from your browser&#39;s official add-ons store.</li><li>The extension starts blocking immediately — no setup required.</li><li>Click the extension icon to pause blocking on a specific site if a page breaks.</li></ol>
+  <p class="license">License: GPL-3.0</p>
+  <p class="platforms">Platforms: Firefox, Chrome/Edge, Safari</p>
+  <p class="link"><a href="https://ublockorigin.com">uBlock Origin website</a></p>
+  <p class="source"><a href="https://github.com/gorhill/uBlock">View source</a></p>
+</article>
+
+</section>
+
+<section>
+  <h2>Operating Systems (1)</h2>
+  
+<article class="resource">
+  <h3>Tails <span class="cost">(Free forever)</span></h3>
+  <p class="category">Operating Systems</p>
+  <p>Free, open-source operating system that runs from a USB stick. It forces all internet traffic through Tor and leaves no trace on the computer after you shut it down.</p>
+  <ol class="steps"><li>Download the Tails USB image from tails.net.</li><li>Install it to a USB stick with the Tails Installer or balenaEtcher.</li><li>Boot your computer from the USB stick and use the included Tor Browser and apps.</li></ol>
+  <p class="license">License: GPL-2.0+ (various by component)</p>
+  <p class="platforms">Platforms: Any PC (USB boot)</p>
+  <p class="link"><a href="https://tails.net">Tails website</a></p>
+  <p class="source"><a href="https://gitlab.tails.boum.org/tails/tails">View source</a></p>
+</article>
+
+</section>
+
+  <footer>
+    <p>Curated by Asdale Dynamics, LLC. No affiliate links. Open licenses only.</p>
+    <p>Generated with <code>node build.js</code>. Run <code>npm test</code> to verify the data.</p>
+  </footer>
+</main>
+</body>
+</html>

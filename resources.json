@@ -1,0 +1,221 @@
+{
+  "name": "Free Privacy & Security Resources Directory",
+  "description": "A category-organized directory of privacy and security tools that are actually free forever — no affiliate links, open licenses only, beginner-friendly usage steps included.",
+  "credit": "Asdale Dynamics, LLC",
+  "categories": [
+    "Passwords",
+    "Encryption",
+    "Browsing",
+    "Messaging",
+    "Email & Identity",
+    "File Sync & Backup",
+    "Browser Extensions",
+    "Operating Systems"
+  ],
+  "resources": [
+    {
+      "id": "bitwarden",
+      "name": "Bitwarden",
+      "category": "Passwords",
+      "description": "Open-source password manager. The free tier includes unlimited passwords on unlimited devices, plus basic two-factor authentication, with no credit card required to sign up.",
+      "cost": "Free tier (no credit card required)",
+      "license": "GPL-3.0",
+      "url": "https://bitwarden.com",
+      "source": "https://github.com/bitwarden/clients",
+      "platforms": ["Windows", "macOS", "Linux", "iOS", "Android", "Web"],
+      "best_for": "Everyday password management",
+      "steps": [
+        "Create a free account at bitwarden.com (no credit card needed).",
+        "Install the Bitwarden app or browser extension on your devices.",
+        "Log in and save your passwords as you use websites; Bitwarden can fill them in for you."
+      ]
+    },
+    {
+      "id": "keepassxc",
+      "name": "KeePassXC",
+      "category": "Passwords",
+      "description": "Offline, open-source password manager. Your passwords live in an encrypted file stored only on your own computer — nothing syncs to the cloud unless you choose to move that file yourself.",
+      "cost": "Free forever",
+      "license": "GPL-3.0",
+      "url": "https://keepassxc.org",
+      "source": "https://github.com/keepassxreboot/keepassxc",
+      "platforms": ["Windows", "macOS", "Linux"],
+      "best_for": "People who want passwords fully offline and under their own control",
+      "steps": [
+        "Download KeePassXC from keepassxc.org and install it.",
+        "Create a new database file and set a strong master password.",
+        "Add your logins manually or import them from another manager; back up the database file regularly."
+      ]
+    },
+    {
+      "id": "veracrypt",
+      "name": "VeraCrypt",
+      "category": "Encryption",
+      "description": "Open-source disk encryption. Create an encrypted container file or encrypt an entire drive so that nobody can read the contents without the password.",
+      "cost": "Free forever",
+      "license": "Apache-2.0 (VeraCrypt license)",
+      "url": "https://veracrypt.fr",
+      "source": "https://github.com/veracrypt/VeraCrypt",
+      "platforms": ["Windows", "macOS", "Linux"],
+      "best_for": "Encrypting sensitive files, backups, or entire drives",
+      "steps": [
+        "Install VeraCrypt from veracrypt.fr.",
+        "Use the Volume Creation Wizard to make an encrypted container file.",
+        "Mount the container with your password whenever you need to access the files inside."
+      ]
+    },
+    {
+      "id": "gnupg",
+      "name": "GnuPG (GPG)",
+      "category": "Encryption",
+      "description": "Open-source encryption tool for files and email. GPG lets you encrypt files so only a chosen recipient can read them, and sign files to prove they really came from you.",
+      "cost": "Free forever",
+      "license": "GPL-3.0",
+      "url": "https://gnupg.org",
+      "source": "https://gnupg.org/source",
+      "platforms": ["Windows", "macOS", "Linux"],
+      "best_for": "Encrypting files and verifying signatures",
+      "steps": [
+        "Install GnuPG (gpg4win on Windows, gnupg via package manager on Linux/macOS).",
+        "Generate your own key pair with `gpg --full-generate-key`.",
+        "Encrypt a file for someone with `gpg --encrypt --recipient <their-email> <file>`."
+      ]
+    },
+    {
+      "id": "tor-browser",
+      "name": "Tor Browser",
+      "category": "Browsing",
+      "description": "Free, open-source browser that routes your traffic through three volunteer relays so websites cannot easily see your IP address or location, and trackers are blocked by default.",
+      "cost": "Free forever",
+      "license": "BSD-3-Clause (Tor), various for components",
+      "url": "https://torproject.org",
+      "source": "https://github.com/TheTorProject/tor-browser",
+      "platforms": ["Windows", "macOS", "Linux", "Android"],
+      "best_for": "Browsing without revealing your IP address",
+      "steps": [
+        "Download Tor Browser only from torproject.org.",
+        "Install and open it — it connects to the Tor network automatically.",
+        "Use it like a normal browser; avoid installing extra add-ons, which can reduce your privacy."
+      ]
+    },
+    {
+      "id": "firefox",
+      "name": "Firefox",
+      "category": "Browsing",
+      "description": "Open-source browser from the non-profit Mozilla. Includes Enhanced Tracking Protection by default and supports privacy extensions such as uBlock Origin.",
+      "cost": "Free forever",
+      "license": "MPL-2.0",
+      "url": "https://mozilla.org/firefox",
+      "source": "https://github.com/mozilla/gecko-dev",
+      "platforms": ["Windows", "macOS", "Linux", "iOS", "Android"],
+      "best_for": "Everyday browsing with built-in tracker blocking",
+      "steps": [
+        "Install Firefox from mozilla.org/firefox.",
+        "Open Settings > Privacy & Security and set Enhanced Tracking Protection to Strict.",
+        "Install uBlock Origin from the Firefox Add-ons site for ad and tracker blocking."
+      ]
+    },
+    {
+      "id": "signal",
+      "name": "Signal",
+      "category": "Messaging",
+      "description": "Free, open-source messenger with end-to-end encryption by default. No ads, no tracking, and the Signal Protocol is used by other major messengers too.",
+      "cost": "Free forever",
+      "license": "AGPL-3.0 (clients), GPL-3.0 (server)",
+      "url": "https://signal.org",
+      "source": "https://github.com/signalapp/Signal-Android",
+      "platforms": ["iOS", "Android", "Windows", "macOS", "Linux"],
+      "best_for": "Private messaging and calls",
+      "steps": [
+        "Install Signal from signal.org or your phone's app store.",
+        "Register with your phone number and set up a registration lock PIN.",
+        "Start a chat — a lock icon means the conversation is end-to-end encrypted."
+      ]
+    },
+    {
+      "id": "onionshare",
+      "name": "OnionShare",
+      "category": "File Sync & Backup",
+      "description": "Open-source tool for sharing files and hosting websites over the Tor network. Files go directly from your computer to the recipient — no third-party file-hosting service in between.",
+      "cost": "Free forever",
+      "license": "GPL-3.0",
+      "url": "https://onionshare.org",
+      "source": "https://github.com/onionshare/onionshare",
+      "platforms": ["Windows", "macOS", "Linux"],
+      "best_for": "Sending files privately without a cloud service",
+      "steps": [
+        "Install OnionShare from onionshare.org.",
+        "Drag a file into OnionShare and click Start sharing.",
+        "Send the generated .onion link to the recipient; they open it in Tor Browser to download."
+      ]
+    },
+    {
+      "id": "syncthing",
+      "name": "Syncthing",
+      "category": "File Sync & Backup",
+      "description": "Open-source, peer-to-peer file synchronization. Your files sync directly between your own devices — there is no central company holding a copy.",
+      "cost": "Free forever",
+      "license": "MPL-2.0",
+      "url": "https://syncthing.net",
+      "source": "https://github.com/syncthing/syncthing",
+      "platforms": ["Windows", "macOS", "Linux", "Android"],
+      "best_for": "Keeping folders in sync across your own devices",
+      "steps": [
+        "Install Syncthing on each device you want to sync.",
+        "Add a folder on one device and share it with the other device's ID.",
+        "Accept the sharing request on the second device; files sync automatically."
+      ]
+    },
+    {
+      "id": "ublock-origin",
+      "name": "uBlock Origin",
+      "category": "Browser Extensions",
+      "description": "Free, open-source ad and tracker blocker. Lightweight and effective, with no acceptable-ads program or whitelisted advertisers.",
+      "cost": "Free forever",
+      "license": "GPL-3.0",
+      "url": "https://ublockorigin.com",
+      "source": "https://github.com/gorhill/uBlock",
+      "platforms": ["Firefox", "Chrome/Edge", "Safari"],
+      "best_for": "Blocking ads and trackers in any browser",
+      "steps": [
+        "Install uBlock Origin from your browser's official add-ons store.",
+        "The extension starts blocking immediately — no setup required.",
+        "Click the extension icon to pause blocking on a specific site if a page breaks."
+      ]
+    },
+    {
+      "id": "tails",
+      "name": "Tails",
+      "category": "Operating Systems",
+      "description": "Free, open-source operating system that runs from a USB stick. It forces all internet traffic through Tor and leaves no trace on the computer after you shut it down.",
+      "cost": "Free forever",
+      "license": "GPL-2.0+ (various by component)",
+      "url": "https://tails.net",
+      "source": "https://gitlab.tails.boum.org/tails/tails",
+      "platforms": ["Any PC (USB boot)"],
+      "best_for": "High-risk privacy work on shared or untrusted computers",
+      "steps": [
+        "Download the Tails USB image from tails.net.",
+        "Install it to a USB stick with the Tails Installer or balenaEtcher.",
+        "Boot your computer from the USB stick and use the included Tor Browser and apps."
+      ]
+    },
+    {
+      "id": "duckduckgo",
+      "name": "DuckDuckGo",
+      "category": "Browsing",
+      "description": "Free search engine that does not track your searches or build a profile on you. Available as a website, browser extension, and mobile browser.",
+      "cost": "Free forever",
+      "license": "Proprietary (free service, not open source)",
+      "url": "https://duckduckgo.com",
+      "source": null,
+      "platforms": ["Web", "iOS", "Android", "Browser extension"],
+      "best_for": "Private web searching",
+      "steps": [
+        "Set duckduckgo.com as your browser's default search engine.",
+        "Or install the DuckDuckGo browser/app for tracker blocking on top of private search.",
+        "Search as usual — your searches are not tied to a personal profile."
+      ]
+    }
+  ]
+}
