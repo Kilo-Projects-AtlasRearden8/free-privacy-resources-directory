@@ -201,20 +201,20 @@
       ]
     },
     {
-      "id": "duckduckgo",
-      "name": "DuckDuckGo",
+      "id": "searxng",
+      "name": "SearXNG",
       "category": "Browsing",
-      "description": "Free search engine that does not track your searches or build a profile on you. Available as a website, browser extension, and mobile browser.",
-      "cost": "Free forever",
-      "license": "Proprietary (free service, not open source)",
-      "url": "https://duckduckgo.com",
-      "source": null,
-      "platforms": ["Web", "iOS", "Android", "Browser extension"],
-      "best_for": "Private web searching",
+      "description": "Free, open-source metasearch engine. It aggregates results from multiple search engines without tracking you or building a profile, and you can use a public instance or self-host it.",
+      "cost": "Free forever (public instances and self-hosting)",
+      "license": "AGPL-3.0",
+      "url": "https://searxng.org",
+      "source": "https://github.com/searxng/searxng",
+      "platforms": ["Linux (self-hosted)", "Web (public instances)"],
+      "best_for": "Private web searching without tracking",
       "steps": [
-        "Set duckduckgo.com as your browser's default search engine.",
-        "Or install the DuckDuckGo browser/app for tracker blocking on top of private search.",
-        "Search as usual — your searches are not tied to a personal profile."
+        "Visit a public SearXNG instance listed at searxng.org/instances.",
+        "Enter your search and use the results just like any search engine.",
+        "No account is needed and your searches are not tied to a personal profile."
       ]
     }
   ]
